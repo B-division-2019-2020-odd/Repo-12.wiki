@@ -1,2 +1,55 @@
-|SL.NO|COMPONENTS|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
-|--|--|--|--|
+### What kind of information  sources are to be searched?
+* Youtube 
+* Search through interest
+* Seeking  information  from shops
+
+
+### What are existing solutions to given problem?
+* Surfing internet is the only solution
+
+
+### Have you  gone through any DIY projects?
+Yes, in school days we had built a robot for competition at PES Bangalore
+
+
+### Portals/websites helpful for project
+* YouTube videos 
+* Instructables.com
+* forums.adafruit.com 
+* mechatronics.com
+* Quora
+* stackexchange.com/electronics
+* Innovation.com
+* forum.arduino.cc
+* Thingiverse
+* Hackaday.com
+* Engineersgarage.com
+* forums.adafruit.com
+* Wikipedia
+
+
+### What are the components  and sub components required?
+* A metal/cardboard  body
+* Containers for keeping  things
+* Material dispenser or motors
+* Two or more compartments
+* Arduino megaboard
+* Beardboard
+* Arduino bluetooth module
+* Screen
+* Desined webpages
+* Fake payment webpage
+* Webpage to app redirector
+* App to control the system
+
+
+|SL.NO|COMPONENTS|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|IMAGE|
+|--|--|--|--|--|
+|01|Arduino|Converts an logical input into a physical output| https://www.arduino.cc/en/guide/introduction |
+|02|Breadboard| A breadboard is a solderless device for temporary prototype with electronics and test circuit designs|http://wiring.org.co/learning/tutorials/breadboard/|
+|03|Dipenser|Integrated with motor helps in dispensing materials|https://circuitdigest.com/article/servo-motor-basics|
+|04|Fake payment page|Helps in simulating a payment page|https://www.jotform.com/build/92438820348462|
+|05|Webpage for choosing items|Helps in choosing which items we need|https://www.wix.com/website/templates/html/online-store/food-drinks-ecom|
+|06|Screen|To display output and also receive input|
+|07|Cardboard| To build and protect the body|
+|08|App|To control the fuction of system|https://play.google.com/store/apps/details?id=name.antonsmirnov.android.arduinodroid2&hl=en_IN|
