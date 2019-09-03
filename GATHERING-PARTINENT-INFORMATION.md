@@ -52,4 +52,4 @@ Yes, in school days we had built a robot for competition at PES Bangalore
 |05|Webpage for choosing items|Helps in choosing which items we need|https://www.wix.com/website/templates/html/online-store/food-drinks-ecom|![WEBPAGE FOR SELECTION OF ITEM](https://github.com/B-division-2019-2020-odd/Repo-12/blob/master/WEBPAGE.jpg)|
 |06|Screen|To display output and also receive input||![SCREEN](https://github.com/B-division-2019-2020-odd/Repo-12/blob/master/screeen.jpg)|
 |07|Cardboard| To build and protect the body||![CARDBOARD](https://github.com/B-division-2019-2020-odd/Repo-12/blob/master/cardboard.png)|
-|08|App|To control the fuction of system|https://play.google.com/store/apps/details?id=name.antonsmirnov.android.arduinodroid2&hl=en_IN|
+|08|App|To control the fuction of system|https://play.google.com/store/apps/details?id=name.antonsmirnov.android.arduinodroid2&hl=en_IN|![ARDUINO MOBILE CONTROLLER](https://github.com/B-division-2019-2020-odd/Repo-12/blob/master/arducontroller%20app.png)
