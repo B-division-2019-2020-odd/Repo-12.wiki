@@ -1,16 +1,12 @@
-### What kind of information  sources are to be searched?
+### Kind of information  sources are to be searched
 * Vlogs
 * Text
 * Books (written)
 * Oral
 
 
-### What are existing solutions to given problem?
-* Surfing internet is the only solution
-
-
-### Have you  gone through any DIY projects?
-Yes, in school days we had built a robot for competition at PES Bangalore
+### Existing solutions to given problem
+Surfing internet and seeking knowledge
 
 
 ### Portals/websites helpful for project
@@ -29,7 +25,7 @@ Yes, in school days we had built a robot for competition at PES Bangalore
 * Wikipedia
 
 
-### What are the components  and sub components required?
+### Components  and sub components required
 * A metal/cardboard  body
 * Containers for keeping  things
 * Material dispenser or motors
