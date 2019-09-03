@@ -1,7 +1,8 @@
 ### What kind of information  sources are to be searched?
-* Youtube 
-* Search through interest
-* Seeking  information  from shops
+* Vlogs
+* Text
+* Books (written)
+* Oral
 
 
 ### What are existing solutions to given problem?
