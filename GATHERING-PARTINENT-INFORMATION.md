@@ -46,7 +46,7 @@ Yes, in school days we had built a robot for competition at PES Bangalore
 |SL.NO|COMPONENTS|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|IMAGE|
 |--|--|--|--|--|
 |01|Arduino|Converts an logical input into a physical output| https://www.arduino.cc/en/guide/introduction |![ARDUINO MEGA BOARD](https://github.com/B-division-2019-2020-odd/Repo-12/blob/master/Arduino-Mega-board-13.png.jpg)|
-|02|Breadboard| A breadboard is a solderless device for temporary prototype with electronics and test circuit designs|http://wiring.org.co/learning/tutorials/breadboard/|
+|02|Breadboard| A breadboard is a solderless device for temporary prototype with electronics and test circuit designs|http://wiring.org.co/learning/tutorials/breadboard/|![BREADBOARD](https://github.com/B-division-2019-2020-odd/Repo-12/blob/master/beardboard.jpg)|
 |03|Dipenser|Integrated with motor helps in dispensing materials|https://circuitdigest.com/article/servo-motor-basics|
 |04|Fake payment page|Helps in simulating a payment page|https://www.jotform.com/build/92438820348462|
 |05|Webpage for choosing items|Helps in choosing which items we need|https://www.wix.com/website/templates/html/online-store/food-drinks-ecom|
