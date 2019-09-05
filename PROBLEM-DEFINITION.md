@@ -1,3 +1,15 @@
+|QUESTIONS|AMSWER|OBJECTTIVE|FUNCTION|CONSTRAINT|
+|--|--|--|--|--|
+|How much can it cost?|about 4000/-|-|-|YES|
+|What is the mode of operation?|Automatic|-|YES|-|
+|What is the size of the system?|Portable|YES|-|-|
+|What is the minimum weight it can carry|about 800 grams|-|-|YES|
+|What are the features to be expected?|Easy to use|YES|-|-|
+|Is it safe to use?|Yes|YES|-|-|
+|Is machine quick?|YES|-|YES|-|
+|What is the material to be used?|Cardboard|-|-|YES|
+
+
 ## Problem definition version 1.1
 
 A vending machine that is easy to use,more reliable, automatic, fast working, reduce human labour,safe for use.A machine which can store and vend more than a item, displaying cost and quantity of item taken,and with safe dispensing system
