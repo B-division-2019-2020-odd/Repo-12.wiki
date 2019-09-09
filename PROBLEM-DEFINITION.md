@@ -11,25 +11,36 @@
 |What is the material to be used?|Cardboard|-|-|YES|
 
 ## PAIRWISE COMPARISON CHART
-|OBJECTIVES|SAFETY|AFFORDABLE|EASY TO USE|AUTOMATIC|SCORE|
+|OBJECTIVES|SAFETY|AFFORDABLE|PORTABLE|AUTOMATIC|SCORE|
 |-|-|-|-|-|-|
 |SAFETY|-|1|0|1|2|
 |AFFORDABLE|0|-|1|1|2|
-|EASY TO USE|1|0|-|1|2|
+|PORTABLE|1|0|-|1|2|
 |AUTOMATIC|0|0|0|-|0|
 
+##RANKING OBJECTIVES
+* SAFETY
+* AFFORDABLE
+* PORTABLE
+* AUTOMATIC
+
 ## Problem definition version 1.1
-A Vending machine for vending cashew and almond nuts must be automatic,portable,affordable and safer to use.
+A Vending machine for vending cashew and almond nuts must be safer to use, affordable, portable and automatic.
 
-
+##IDENTIFING CONSTRAINTS
+* SHOULD NOT COST MORE THAN 4000gms
+* SHOULD BE ABLE TO BEAR WEIGHT ABOUT 
 
 ## Problem definition version 1.2
-A Vending machine for vending cashew and almond nuts must be automatic,portable,affordable and safer to use. The cost of machine must be at most Rs 4000/-, having capacity to bear a weight of 800 g.
+A Vending machine for vending cashew and almond nuts must be automatic, portable, affordable and safer to use. The cost of machine must be at most Rs 4000/-, having capacity to bear a weight of 800 g.
 
-
+##ESTABLISHING FUNCTIONS
+* DETECT AND IDENTIFY ITEM CODE
+* DISPLAY COST
+* ACCEPT AND VALIDATE MONEY
+* 
 ## Problem definition version 1.3
-A Vending machine for vending cashew and almond nuts must be automatic,portable,affordable and safer to use. The cost of machine must be at most Rs 4000/-, having capacity to bear a weight of 800 g.
-The machine must detect and verify the given code for the item from the user. It must display cost for the item, it must accept money inserted, must validate the amount and dispense the desired item with display of cost and quantity vended.It should be portable and must automatically start when needed.
+A Vending machine for vending cashew and almond nuts must be automatic, portable, affordable and safer to use. The cost of machine must be at most Rs 4000/-, having capacity to bear a weight of 800 g. The machine must detect and verify the given code for the item from the user. It must display cost for the item, it must accept money inserted, must validate the amount and dispense the desired item.
 
 
 
