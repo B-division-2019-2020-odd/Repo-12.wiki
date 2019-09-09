@@ -13,7 +13,7 @@
 
 ## Problem definition version 1.1
 
-A vending machine that is easy to use,more reliable, automatic, fast working, reduce human labor,safe for use.A machine which can store and vend more than a one item, displaying cost and quantity of item taken,and with safe dispensing system.
+A vending machine that is easy to use,more reliable, automatic, fast working, reduce human labour,safe for use.A machine which can store and vend more than a one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
 
 ## Problem definition version 1.2
