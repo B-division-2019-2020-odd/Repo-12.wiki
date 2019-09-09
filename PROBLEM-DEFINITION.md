@@ -29,7 +29,7 @@ A Vending machine for vending cashew and almond nuts must be automatic,portable,
 
 ## Problem definition version 1.3
 A Vending machine for vending cashew and almond nuts must be automatic,portable,affordable and safer to use. The cost of machine must be at most Rs 4000/-, having capacity to bear a weight of 800 g.
-The vending machine for vending almond and cashew nuts should be safe, easy, automatic and portable. It should cost at the most 4,000/-. It must bear a weight of 800 g .The machine must detect and verify the given code for the item from the user. It must display cost for the item, it must accept money inserted, must validate the amount and dispense the desired item with display of cost and quantity vended.It should be portable and must automatically start when needed.
+The machine must detect and verify the given code for the item from the user. It must display cost for the item, it must accept money inserted, must validate the amount and dispense the desired item with display of cost and quantity vended.It should be portable and must automatically start when needed.
 
 
 
