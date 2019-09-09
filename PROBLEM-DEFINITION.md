@@ -11,12 +11,12 @@
 |What is the material to be used?|Cardboard|-|-|YES|
 
 ## PAIRWISE COMPARISON CHART
-|OBJECTIVES|SAFETY|AFFORDABLE|EASY TO USE|AUTOMATIC|
-|-|-|-|-|-|
-|SAFETY|-|1|0|1|
-|AFFORDABLE|0|-|1|1|
-|EASY TO USE|1|0|-|1|
-|AUTOMATIC|0|0|0|-|
+|OBJECTIVES|SAFETY|AFFORDABLE|EASY TO USE|AUTOMATIC|SCORE|
+|-|-|-|-|-|-|
+|SAFETY|-|1|0|1|2|
+|AFFORDABLE|0|-|1|1|2|
+|EASY TO USE|1|0|-|1|2|
+|AUTOMATIC|0|0|0|-|0|
 
 ## Problem definition version 1.1
 A Vending machine for vending cashew and almond nuts must be automatic,portable,affordable and safer to use.
