@@ -10,10 +10,17 @@
 |Is machine quick?|YES|-|YES|-|
 |What is the material to be used?|Cardboard|-|-|YES|
 
+## PAIRWISE COMPARISON CHART
+|OBJECTIVES|SAFETY|AFFORDABLE|EASY TO USE|AUTOMATIC|
+|-|-|-|-|-|
+|SAFETY|-|1|0|1|
+|AFFORDABLE|0|-|1|1|
+|EASY TO USE|1|0|-|1|
+|AUTOMATIC|0|0|0|-|
 
 ## Problem definition version 1.1
 
-A vending machine that is easy to use,more reliable, automatic, fast working, reduce human labour,safe for use.A machine which can store and vend more than a one item, displaying cost and quantity of item taken,and with safe dispensing system.
+
 
 
 ## Problem definition version 1.2
